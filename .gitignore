@@ -1,0 +1,44 @@
+# Node modules
+node_modules/
+
+# Next.js build output
+.next/
+.next/cache/
+.next/cache/**
+.next/cache/webpack/
+.next/cache/webpack/**
+out/
+build/
+dist/
+
+# Hardhat / Solidity
+artifacts/
+cache/
+deployments/
+typechain/
+ 
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Coverage
+coverage/
+
+# OS files
+.DS_Store
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# Temporary files
+tmp/
+temp/
+
+# Others
+/*.tgz
+/.parcel-cache/node_modules
